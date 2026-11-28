@@ -1,0 +1,10 @@
+{
+  "name": "Stopař — GPS hra",
+  "short_name": "Stopař",
+  "description": "Mobilní hra se šesti GPS stanovišti a hádankami.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f7f8f5",
+  "theme_color": "#173b32",
+  "lang": "cs"
+}

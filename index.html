@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#173b32">
+  <meta name="description" content="Jednoduchá mobilní GPS hra se šesti stanovišti a hádankami.">
+  <title>Stopař — GPS hra</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <div class="brand-mark" aria-hidden="true">S</div>
+      <div>
+        <p class="eyebrow">DOBRODRUŽSTVÍ ZAČÍNÁ</p>
+        <h1>Stopař</h1>
+      </div>
+      <button class="icon-button" id="reset-button" type="button" aria-label="Začít hru znovu" title="Začít znovu">↻</button>
+    </header>
+
+    <section class="intro-card">
+      <div class="intro-copy">
+        <span class="tag"><span class="tag-dot"></span> Hra pro jednoho hráče</span>
+        <h2>Najdi všech šest<br>stanovišť.</h2>
+        <p>Vydej se na místo, ověř svou polohu a vyřeš úkol. Každé další stanoviště se odkryje až po splnění toho předchozího.</p>
+      </div>
+      <div class="compass" aria-hidden="true"><span>✦</span></div>
+      <div class="progress-area">
+        <div class="progress-label"><span>Tvůj postup</span><strong id="progress-count">0 / 6</strong></div>
+        <div class="progress-track"><div class="progress-fill" id="progress-fill"></div></div>
+      </div>
+    </section>
+
+    <div class="section-heading">
+      <div><p class="eyebrow">TVÁ CESTA</p><h2>Stanoviště</h2></div>
+      <span class="route-count">01 — 06</span>
+    </div>
+
+    <section class="stops" id="stops" aria-label="Seznam stanovišť" aria-live="polite"></section>
+
+    <footer>
+      <span class="footer-icon" aria-hidden="true">⌖</span>
+      <p>Poloha se používá pouze při ověření stanoviště a zůstává ve tvém zařízení.</p>
+    </footer>
+  </main>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js" defer></script>
+</body>
+</html>
